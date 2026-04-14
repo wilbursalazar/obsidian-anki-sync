@@ -1,0 +1,19 @@
+.obsidian-anki-sync-preview {
+  padding: 0.5rem 0;
+}
+
+.obsidian-anki-sync-preview h4 {
+  margin: 1rem 0 0.35rem;
+}
+
+.obsidian-anki-sync-preview pre {
+  white-space: pre-wrap;
+  background: var(--background-secondary);
+  padding: 0.75rem;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.obsidian-anki-sync-preview .status {
+  font-weight: 600;
+}

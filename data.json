@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "deckName": "Obsidian",
+    "ankiUrl": "http://localhost:8765",
+    "modelBasic": "Basic",
+    "modelCloze": "Cloze",
+    "appendSourceLink": true,
+    "sourceLinkLabel": "Open in Obsidian",
+    "sourceFieldBasic": "Back",
+    "sourceFieldCloze": "Back Extra",
+    "useFrontmatterTags": true,
+    "folderToTag": true,
+    "excludedFolders": [
+      ".obsidian",
+      "Templates",
+      "Archive",
+      "Trash"
+    ],
+    "previewLimit": 100
+  },
+  "cardIndex": {
+    "ef8481e5a731": {
+      "noteId": 1776142642138,
+      "modelName": "Basic",
+      "updatedAt": 1776142754591
+    },
+    "34f5bf1ba48c": {
+      "noteId": 1776142677009,
+      "modelName": "Basic",
+      "updatedAt": 1776142677012
+    },
+    "d68300df07bb": {
+      "noteId": 1776142677035,
+      "modelName": "Basic",
+      "updatedAt": 1776142754643
+    },
+    "d36603cf3a3a": {
+      "noteId": 1776142677060,
+      "modelName": "Cloze",
+      "updatedAt": 1776142754692
+    }
+  }
+}
